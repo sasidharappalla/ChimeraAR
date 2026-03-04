@@ -36,7 +36,7 @@ Whether you want to paint custom decals on your walls or hang virtual posters of
 
 Check out Chimera AR in action! Watch the demo below to see how physical and virtual worlds collide:
 
-[![Chimera AR Demo](https://img.shields.io/badge/Watch_Demo_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/file/d/1fsJIH077p1_tlMWD5MxpPqV9fbBfoZwS/view?usp=drive_link)
+[![Chimera AR Demo](https://img.shields.io/badge/Watch_Demo_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/file/d/1bghg1QMUIdVEpQdvXBD6O100r9irB5Jw/view?usp=drive_link)
 
 *(Click the button above to view the demo on Google Drive)*
 
